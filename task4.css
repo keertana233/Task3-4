@@ -1,0 +1,132 @@
+body{
+    margin: 0px 0px 0px;
+    background-color: whitesmoke;
+}
+
+#main1{
+ width: 1600px;
+ height: 280px;
+ margin: 0px 0px 0px;
+ display:flex;
+ justify-content: center;
+ text-align: center;
+ justify-content: space-evenly ;
+ background-color: whitesmoke;
+}
+.im1{
+    padding-top: 15px;
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+}
+h3{
+    text-align: center;
+}
+
+.two{
+    height: 230px;
+    width: 300px;
+    background-color: white;
+     margin-top: 10px;
+     border-radius: 10px;
+     box-shadow: 1px 1px 3px gray;
+     padding-bottom: 10px;
+}
+
+.three{
+    height: 230px;
+    width: 300px;
+    background-color:white;
+     margin-top: 10px;
+     border-radius: 10px;
+     box-shadow: 1px 1px 3px gray;
+     margin-right: 300px;
+     padding-bottom: 10px;
+}
+
+.one{
+    height: 230px;
+    width: 300px;
+    background-color: white;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px gray;
+    margin-left: 220px;
+    padding-bottom: 10px;
+}
+#main2{
+width: 1600px;
+ height: 330px;
+ background-color:white;
+  margin: 0px 0px 0px;
+  display: flex;
+  justify-content: center;
+  justify-content:space-evenly;
+}
+.box1{
+    height: 330px;
+    width: 230px;
+    background-color: white;
+   border: 1px solid lightgray;
+    box-shadow: 1px 1px 1px lightgray;
+    border-radius:5px;
+    margin-left: 210px;
+    
+}
+.box1 h4,p{
+    padding-left: 15px;
+}
+.box2{
+    height: 330px;
+    width: 230px;
+    background-color: white;
+    border: 1px solid lightgray;
+    box-shadow: 1px 1px 1px lightgray;
+    border-radius:5px;
+}
+.box2 h4,p{
+    padding-left: 15px;
+}
+.box3{
+    height: 330px;
+    width: 230px;
+    background-color: white;
+    border: 1px solid lightgray;
+    box-shadow: 1px 1px 1px lightgray;
+    border-radius:5px;
+}
+.box3 h4,p{
+    padding-left: 15px;
+}
+.box4{
+    height: 330px;
+    width: 230px;
+    background-color: white;
+    border: 1px solid lightgray;
+    box-shadow: 1px 1px 1px lightgray;
+    border-radius:5px;
+    margin-right: 280px;
+}
+.box4 h4,p{
+    padding-left: 15px;
+}
+section{
+    padding-top: 10px;
+    background-color: white;
+    height: 580px;
+}
+img{
+    height: 130px;
+    width: 230px;
+    border-radius: 5px;
+}
+#bt{
+     color:#1c8ef9;
+     border: 2px solid #1c8ef9;
+     height: 30px;
+     width: 200px;
+     margin-left: 670px;
+     border-radius: 5px;
+     align-content: center;
+    
+}
